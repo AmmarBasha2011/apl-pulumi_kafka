@@ -1,0 +1,20 @@
+{
+  "name": "pulumi_kafka",
+  "package": "pulumi-kafka",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_kafka للغة APL",
+  "description": "مكتبة pulumi_kafka للغة APL. كلمات عربية للغة APL تلف حزمة pulumi_kafka.",
+  "entry": "pulumi_kafka_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-kafka"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_kafka"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_kafka"
+}
