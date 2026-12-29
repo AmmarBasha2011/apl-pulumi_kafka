@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة pulumi_kafka للغة APL
 
 مكتبة pulumi_kafka للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pulumi_kafka`.
